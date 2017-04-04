@@ -1,3 +1,6 @@
+_(this is a document I made a couple of years ago. It summarizes a lot of aspects that I think will become important when you want to make 'the true alternative'. A seismic data storage library that would be able to take the role that formats like PNG have nowadays. Open and used by everyone because use is easy, fast and free. I personally feel that the available solutions today - which have been there for some time already - did not succeed because they failed to handle all aspects that count)_
+
+
 ## General requirements
 * [Project on github](ProjectLocation)
 * [Everything available through git/svn on github](VersioningSystemAndAccessPoint)
