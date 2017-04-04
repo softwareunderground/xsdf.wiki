@@ -1,4 +1,4 @@
-## Generalized IO Strategy ==
+## Generalized IO Strategy
 
 All that matters to the user of our tools is access that is easy to use and fast. Only when data management comes into play actual storage methods will become an issue. The central issue is therefore not *how* things are done, but more *what* our tools will deliver.
 
