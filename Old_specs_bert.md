@@ -49,7 +49,7 @@
 
 ## Data storage native format
 * [Database-style modification.](DataModificationPolicy)
-    - support staged for commit
+    - support 'staged for commit'
     - write-locking mechanism when editing
 * [Bricking supported.](BrickingPolicy)
 * [Compression if feasible.](CompressionPolicy)
