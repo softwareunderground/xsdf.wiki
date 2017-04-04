@@ -48,7 +48,7 @@
 * [In-place editing.](InPlaceEditing)
 
 ## Data storage native format
- [Database-style modification.](DataModificationPolicy)
+* [Database-style modification.](DataModificationPolicy)
     - support staged for commit
     - write-locking mechanism when editing
 * [Bricking supported.](BrickingPolicy)
